@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A WordPress 7.1.5 install (PHP ≥ 7.4) for the band **No Way No**, site language Spanish (Colombia), `es_CO`. Git tracks only the custom work (theme, plugin incl. `build/`, CLAUDE.md) via a whitelist `.gitignore`; WordPress core, uploads, `wp-config.php` and `node_modules` are ignored. `wp-config.php` is still **empty (0 bytes)**, so the local site is not configured yet. Create it from `wp-config-sample.php`.
+A WordPress 7.1.5 install (PHP ≥ 7.4) for the band **No Way No**, site language Spanish (Colombia), `es_CO`. Git versions the whole site (core included) so it can be cloned onto a server; `.gitignore` excludes only `wp-config.php`, `.htaccess`, `wp-content/uploads`, caches and `node_modules` (the plugin's `build/` is versioned). `wp-config.php` is still **empty (0 bytes)**, so the local site is not configured yet. Create it from `wp-config-sample.php`.
 
 PHP comes from Laravel Herd (`~/Library/Application Support/Herd/bin/php`). WP-CLI and the `mysql` client are not installed.
 
