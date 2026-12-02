@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A WordPress 7.1.5 install (PHP ≥ 7.4) for the band **No Way No**, site language Spanish (Colombia), `es_CO`. Git versions the whole site (core included) so it can be cloned onto a server; `.gitignore` excludes only `wp-config.php`, `.htaccess`, `wp-content/uploads`, caches and `node_modules` (the plugin's `build/` is versioned). `wp-config.php` is still **empty (0 bytes)**, so the local site is not configured yet. Create it from `wp-config-sample.php`.
+A WordPress 7.1.5 install (PHP ≥ 7.4) for the band **No Way No**, site language Spanish (Colombia), `es_CO`. Git versions the whole site (core included) so it can be cloned onto a server; `.gitignore` excludes only `.env`, `.htaccess`, `wp-content/uploads`, caches and `node_modules` (the plugin's `build/` is versioned). `wp-config.php` is versioned and holds no secrets: it loads `.env` (one level above the web root first, then the root; real env vars win) with a small built-in parser, no Composer. Never put credentials in `wp-config.php`; add new settings to both `.env.example` and `wp-config.php`. Without `.env` the site answers 503 "Site not configured".
 
 PHP comes from Laravel Herd (`~/Library/Application Support/Herd/bin/php`). WP-CLI and the `mysql` client are not installed.
 
@@ -46,4 +46,4 @@ The theme has no build step. Its per-block CSS in `assets/css/blocks/{namespace}
 
 Translations: the `.po` files are the source of truth: `themes/nowayno/languages/es_CO.po` (domain `nowayno`) and `plugins/nowayno-core/languages/nowayno-core-es_CO.po` (domain `nowayno-core`). The `.mo`, `.l10n.php` and JS `.json` files are generated from them (WP-CLI: `wp i18n make-mo|make-php|make-json`). Source strings are English. The block.json title and description strings use the `block title` / `block description` contexts, pattern headers use `Pattern title` / `Pattern description`.
 
-Local preview without a database: WordPress Playground (`npx @wp-playground/cli server --mount=<theme>:/wordpress/wp-content/themes/nowayno --mount=<plugin>:/wordpress/wp-content/plugins/nowayno-core`). It runs on SQLite and has nothing to do with the empty `wp-config.php`.
+Local preview without a database: WordPress Playground (`npx @wp-playground/cli server --mount=<theme>:/wordpress/wp-content/themes/nowayno --mount=<plugin>:/wordpress/wp-content/plugins/nowayno-core`). It runs on SQLite and ignores the repo's `wp-config.php`/`.env`.

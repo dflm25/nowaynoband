@@ -73,11 +73,15 @@ Pasos:
    ```sh
    git clone <url-del-repo> .
    ```
-2. **Crea `wp-config.php`** a partir de `wp-config-sample.php`:
-   - Llena los datos de la base de datos.
-   - Genera las claves en <https://api.wordpress.org/secret-key/1.1/salt/>.
+2. **Crea el `.env`** con las credenciales. `wp-config.php` ya viene en el repo y las lee de ahí:
+   ```sh
+   cp .env.example ../.env    # un nivel arriba de la carpeta pública: no se puede abrir desde internet
+   ```
+   - Llena `DB_NAME`, `DB_USER`, `DB_PASSWORD` y `DB_HOST`.
+   - Genera las claves con el comando de `php` que trae `.env.example`.
+   - Si el `.env` queda dentro de la carpeta pública, el servidor web debe bloquear los archivos que empiezan con punto.
 
-   Este archivo no va en git porque tiene contraseñas.
+   El `.env` nunca va en git. Sin él, el sitio responde «Site not configured».
 3. **Base de datos y medios**, según el caso:
    - **Sitio nuevo:** abre el dominio y sigue el instalador de WordPress.
    - **Copia de un sitio existente:** importa el volcado `.sql` y sube `wp-content/uploads/` por SFTP o rsync. Ninguno de los dos está en git.
@@ -129,7 +133,8 @@ npx @wp-playground/cli server \
 ## Qué no está en git
 
 Definido en [`.gitignore`](.gitignore):
-- `wp-config.php` y `.htaccess`: los crea cada servidor.
+- `.env`: credenciales de la base de datos y claves. Cada entorno crea el suyo desde [`.env.example`](.env.example). `wp-config.php` **sí** está en git, porque no tiene secretos.
+- `.htaccess`: lo crea cada servidor.
 - `wp-content/uploads/`: las fotos, portadas y audios subidos desde el panel. Se respaldan junto con la base de datos.
 - Cachés, logs y `node_modules/`.
 
