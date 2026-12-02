@@ -1,0 +1,44 @@
+{
+	"translation-revision-date": "2026-12-02 00:00+0000",
+	"generator": "nowayno-i18n",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "es_CO",
+				"plural-forms": "nplurals=2; plural=n != 1;"
+			},
+			"All concerts": [
+				"Todos los conciertos"
+			],
+			"Concert": [
+				"Concierto"
+			],
+			"Concerts": [
+				"Conciertos"
+			],
+			"Message when there are no concerts": [
+				"Mensaje cuando no hay conciertos"
+			],
+			"No dates announced yet.": [
+				"Aún no hay fechas anunciadas."
+			],
+			"Number of concerts": [
+				"Número de conciertos"
+			],
+			"Past concerts": [
+				"Conciertos pasados"
+			],
+			"Show": [
+				"Mostrar"
+			],
+			"Type": [
+				"Tipo"
+			],
+			"Upcoming concerts": [
+				"Próximos conciertos"
+			]
+		}
+	}
+}

@@ -1,0 +1,10 @@
+/* Outline: hollow display type. */
+.wp-block-heading.is-style-nwn-outline {
+	color: transparent !important;
+	-webkit-text-stroke: max(1.5px, 0.012em) var(--wp--preset--color--white);
+	paint-order: stroke fill;
+}
+
+.wp-block-heading.is-style-nwn-outline.has-red-color {
+	-webkit-text-stroke-color: var(--wp--preset--color--red);
+}

@@ -1,0 +1,80 @@
+{
+	"translation-revision-date": "2026-12-02 00:00+0000",
+	"generator": "nowayno-i18n",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "es_CO",
+				"plural-forms": "nplurals=2; plural=n != 1;"
+			},
+			"(no title)": [
+				"(sin título)"
+			],
+			"A specific release": [
+				"Un lanzamiento específico"
+			],
+			"Background photo": [
+				"Foto de fondo"
+			],
+			"Choose photo": [
+				"Elegir foto"
+			],
+			"Current release (single release template)": [
+				"Lanzamiento actual (plantilla de lanzamiento)"
+			],
+			"Featured": [
+				"Destacado"
+			],
+			"Featured on the homepage": [
+				"Destacado en la página de inicio"
+			],
+			"Featured release": [
+				"Lanzamiento destacado"
+			],
+			"Featured release (automatic)": [
+				"Lanzamiento destacado (automático)"
+			],
+			"Full-screen hero": [
+				"Portada a pantalla completa"
+			],
+			"Layout": [
+				"Diseño"
+			],
+			"Optional band or live photo behind the release. It is shown in high-contrast black and white.": [
+				"Foto opcional de la banda o en vivo detrás del lanzamiento. Se muestra en blanco y negro de alto contraste."
+			],
+			"Release": [
+				"Lanzamiento"
+			],
+			"Remove": [
+				"Quitar"
+			],
+			"Remove photo": [
+				"Quitar foto"
+			],
+			"Replace": [
+				"Reemplazar"
+			],
+			"Replace photo": [
+				"Reemplazar foto"
+			],
+			"Show": [
+				"Mostrar"
+			],
+			"Show streaming platforms": [
+				"Mostrar plataformas de streaming"
+			],
+			"Shows the release marked \"Featured on the homepage\", or the newest one.": [
+				"Muestra el lanzamiento marcado como «Destacado en la página de inicio» o, si no hay, el más reciente."
+			],
+			"Title heading level": [
+				"Nivel de encabezado del título"
+			],
+			"Type": [
+				"Tipo"
+			]
+		}
+	}
+}

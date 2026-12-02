@@ -1,0 +1,63 @@
+/* Label: mono uppercase with a short red lead-in rule. */
+.is-style-nwn-label {
+	font-family: var(--wp--preset--font-family--mono);
+	font-size: var(--wp--preset--font-size--x-small);
+	font-weight: 500;
+	letter-spacing: var(--wp--custom--letter-spacing--label);
+	line-height: 1.4;
+	text-transform: uppercase;
+}
+
+.is-style-nwn-label:not(.has-text-color) {
+	color: var(--wp--preset--color--text-secondary);
+}
+
+.is-style-nwn-label::before {
+	content: "";
+	display: inline-block;
+	width: 2rem;
+	height: 1px;
+	margin-inline-end: 0.75rem;
+	vertical-align: middle;
+	background: var(--wp--preset--color--red);
+}
+
+.is-style-nwn-label.has-text-align-center::before,
+.is-style-nwn-label.nwn-no-rule::before {
+	display: none;
+}
+
+/* Marquee: a strip of oversized type that scrolls endlessly. */
+.is-style-nwn-marquee {
+	overflow: hidden;
+	white-space: nowrap;
+	font-family: var(--wp--preset--font-family--display);
+	font-weight: 800;
+	line-height: 1;
+	text-transform: uppercase;
+}
+
+.nwn-marquee__track {
+	display: inline-flex;
+	will-change: transform;
+}
+
+.nwn-marquee__track > span {
+	padding-inline-end: 0.5em;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.nwn-marquee__track {
+		animation: nwn-marquee 32s linear infinite;
+	}
+
+	.is-style-nwn-marquee:hover .nwn-marquee__track {
+		animation-play-state: paused;
+	}
+}
+
+@keyframes nwn-marquee {
+	to {
+		transform: translateX(-50%);
+	}
+}

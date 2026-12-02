@@ -1,0 +1,40 @@
+.nwn-brand-logo {
+	line-height: 0;
+
+	a {
+		display: inline-block;
+		color: inherit;
+		text-decoration: none;
+	}
+
+	img {
+		display: block;
+		max-width: 100%;
+	}
+
+	&.aligncenter {
+		text-align: center;
+
+		img {
+			margin-inline: auto;
+		}
+	}
+}
+
+/* Typographic fallback until the official logo is uploaded. */
+.nwn-brand-logo__text {
+	display: inline-block;
+	font-family: var(--wp--preset--font-family--display);
+	font-size: var(--wp--preset--font-size--large, 1.5rem);
+	font-weight: 800;
+	line-height: 1;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	white-space: nowrap;
+}
+
+.nwn-brand-logo.is-full .nwn-brand-logo__text {
+	font-size: var(--wp--preset--font-size--xx-large, 4.5rem);
+	line-height: 0.85;
+	white-space: normal;
+}

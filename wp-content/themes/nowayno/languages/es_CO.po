@@ -1,0 +1,274 @@
+# Spanish (Colombia) translation for nowayno.
+# Source of truth for the generated .mo, .l10n.php and .json files.
+msgid ""
+msgstr ""
+"Project-Id-Version: nowayno\n"
+"Language: es_CO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: nowayno\n"
+
+msgid "%s — Out now on every platform ● No Way No ● Alternative rock ●"
+msgstr "%s — Ya disponible en todas las plataformas ● No Way No ● Rock alternativo ●"
+
+msgid "All music →"
+msgstr "Toda la música →"
+
+msgid "Alternative rock made with distortion, nerve and no permission asked. Write the band's story here: where it comes from, what it fights for, how it sounds live."
+msgstr "Rock alternativo hecho con distorsión, nervio y sin pedir permiso. Escribe aquí la historia de la banda: de dónde viene, por qué pelea, cómo suena en vivo."
+
+msgid "Back to home"
+msgstr "Volver al inicio"
+
+msgid "Back to top ↑"
+msgstr "Volver arriba ↑"
+
+msgid "Backstage · Studio · Live"
+msgstr "Backstage · Estudio · En vivo"
+
+msgid "Band"
+msgstr "Banda"
+
+msgctxt "Pattern title"
+msgid "Band: line-up"
+msgstr "Banda: alineación"
+
+msgctxt "Pattern description"
+msgid "Bleeding outlined title over an asymmetric black-and-white photo mosaic. Add your photos to the gallery."
+msgstr "Título en contorno que desborda sobre un mosaico asimétrico de fotos en blanco y negro. Agrega tus fotos a la galería."
+
+msgid "Book the band"
+msgstr "Contrata a la banda"
+
+msgid "Booking"
+msgstr "Booking"
+
+msgctxt "Pattern title"
+msgid "Booking"
+msgstr "Booking"
+
+msgid "Booking & press"
+msgstr "Booking y prensa"
+
+msgctxt "Custom template name"
+msgid "Canvas (no title, full width)"
+msgstr "Lienzo (sin título, ancho completo)"
+
+msgid "Complete page layouts."
+msgstr "Diseños de página completos."
+
+msgid "Concerts, festivals, press and collaborations. Tell us about your stage."
+msgstr "Conciertos, festivales, prensa y colaboraciones. Cuéntanos sobre tu escenario."
+
+msgid "Discography"
+msgstr "Discografía"
+
+msgctxt "block style"
+msgid "Discography"
+msgstr "Discografía"
+
+msgid "Editorial homepage sections."
+msgstr "Secciones editoriales para la página de inicio."
+
+msgctxt "block style"
+msgid "Editorial mosaic"
+msgstr "Mosaico editorial"
+
+msgid "Error 404"
+msgstr "Error 404"
+
+msgid "Every release, loud and in order. Start with the newest and work your way back."
+msgstr "Cada lanzamiento, a todo volumen y en orden. Empieza por el más nuevo y viaja hacia atrás."
+
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr "Pie de página"
+
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "Pie de página"
+
+msgctxt "Pattern description"
+msgid "Full-screen opening with the featured release (cover, title, Listen now) and a red marquee strip."
+msgstr "Apertura a pantalla completa con el lanzamiento destacado (portada, título, Escuchar ahora) y una franja roja en movimiento."
+
+msgctxt "block style"
+msgid "Ghost"
+msgstr "Contorno"
+
+msgctxt "Pattern title"
+msgid "Header"
+msgstr "Cabecera"
+
+msgctxt "Template part name"
+msgid "Header"
+msgstr "Cabecera"
+
+msgctxt "Pattern title"
+msgid "Hero: featured release"
+msgstr "Portada: lanzamiento destacado"
+
+msgctxt "Pattern title"
+msgid "Homepage"
+msgstr "Página de inicio"
+
+msgctxt "block style"
+msgid "Label"
+msgstr "Etiqueta"
+
+msgid "Let's make noise"
+msgstr "Hagamos ruido"
+
+msgctxt "block style"
+msgid "Line-up"
+msgstr "Alineación"
+
+msgid "Live"
+msgstr "En vivo"
+
+msgctxt "Pattern title"
+msgid "Live: upcoming concerts"
+msgstr "En vivo: próximos conciertos"
+
+msgctxt "block style"
+msgid "Marquee"
+msgstr "Marquesina"
+
+msgctxt "block style"
+msgid "Monochrome"
+msgstr "Monocromo"
+
+msgid "Music"
+msgstr "Música"
+
+msgctxt "Pattern title"
+msgid "Music: discography"
+msgstr "Música: discografía"
+
+msgid "New music is on the way."
+msgstr "Viene música nueva."
+
+msgid "News"
+msgstr "Noticias"
+
+msgid "No Way No"
+msgstr "No Way No"
+
+msgid "No Way No: Pages"
+msgstr "No Way No: páginas"
+
+msgid "No Way No: Sections"
+msgstr "No Way No: secciones"
+
+msgid "No way"
+msgstr "No way"
+
+msgid "Nothing here yet."
+msgstr "Aún no hay nada aquí."
+
+msgid "On screen"
+msgstr "En pantalla"
+
+msgid "On<br>stage"
+msgstr "En<br>tarima"
+
+msgctxt "block style"
+msgid "Outline"
+msgstr "Contorno de texto"
+
+msgctxt "Pattern description"
+msgid "Outlined heading, band statement and staggered member portraits."
+msgstr "Título en contorno, manifiesto de la banda y retratos escalonados de los integrantes."
+
+msgctxt "Pattern description"
+msgid "Oversized heading and an asymmetric grid of releases (newest first)."
+msgstr "Título gigante y una cuadrícula asimétrica de lanzamientos (los más nuevos primero)."
+
+msgid "Photos"
+msgstr "Fotos"
+
+msgctxt "Pattern title"
+msgid "Photos: editorial mosaic"
+msgstr "Fotos: mosaico editorial"
+
+msgctxt "block style"
+msgid "Poster frame"
+msgstr "Marco de afiche"
+
+msgctxt "Pattern description"
+msgid "Poster-style call to action with booking email and press kit."
+msgstr "Llamado a la acción tipo afiche con correo de booking y kit de prensa."
+
+msgid "Press kit (EPK)"
+msgstr "Kit de prensa (EPK)"
+
+msgctxt "block style"
+msgid "Red line"
+msgstr "Línea roja"
+
+msgid "Search"
+msgstr "Buscar"
+
+msgctxt "block style"
+msgid "Sound wave"
+msgstr "Onda sonora"
+
+msgctxt "Pattern description"
+msgid "Sound-wave divider, heading and a screening layout of the latest music videos."
+msgstr "Divisor de onda sonora, título y una sala de proyección con los últimos videoclips."
+
+msgctxt "Pattern description"
+msgid "Sticky title column beside a tour-poster list of upcoming concerts."
+msgstr "Columna de título fija junto a una lista tipo afiche de gira con los próximos conciertos."
+
+msgid "The No Way No theme needs the \"No Way No Core\" plugin for releases, concerts, members and videos. Please activate it."
+msgstr "El tema No Way No necesita el plugin «No Way No Core» para lanzamientos, conciertos, integrantes y videos. Actívalo, por favor."
+
+msgid "The band"
+msgstr "La banda"
+
+msgctxt "Pattern description"
+msgid "The full homepage: featured release, music, band, concerts, videos, photos and booking."
+msgstr "La página de inicio completa: lanzamiento destacado, música, banda, conciertos, videos, fotos y booking."
+
+msgid "This page went off the setlist. Try a search or head back home."
+msgstr "Esta página se salió del setlist. Prueba buscando o vuelve al inicio."
+
+msgid "Videos"
+msgstr "Videos"
+
+msgctxt "Pattern title"
+msgid "Videos"
+msgstr "Videos"
+
+msgid "Where the songs really happen. Get your ticket before it's gone."
+msgstr "Donde las canciones pasan de verdad. Consigue tu boleta antes de que se agote."
+
+msgid "Write to us"
+msgstr "Escríbenos"
+
+msgctxt "section anchor"
+msgid "band"
+msgstr "banda"
+
+msgctxt "section anchor"
+msgid "booking"
+msgstr "booking"
+
+msgctxt "section anchor"
+msgid "live"
+msgstr "en-vivo"
+
+msgctxt "section anchor"
+msgid "music"
+msgstr "musica"
+
+msgctxt "section anchor"
+msgid "photos"
+msgstr "fotos"
+
+msgctxt "section anchor"
+msgid "videos"
+msgstr "videos"

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "nowayno/events",
+  "version": "1.0.0",
+  "title": "Concerts",
+  "category": "nowayno",
+  "icon": "tickets-alt",
+  "description": "List of upcoming or past concerts with dates, venues and ticket links.",
+  "keywords": [
+    "tour",
+    "shows",
+    "gigs",
+    "events",
+    "tickets",
+    "live"
+  ],
+  "textdomain": "nowayno-core",
+  "attributes": {
+    "show": {
+      "type": "string",
+      "enum": [
+        "upcoming",
+        "past",
+        "all"
+      ],
+      "default": "upcoming"
+    },
+    "count": {
+      "type": "number",
+      "default": 6
+    },
+    "emptyMessage": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "anchor": true,
+    "spacing": {
+      "margin": [
+        "top",
+        "bottom"
+      ]
+    }
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php"
+}

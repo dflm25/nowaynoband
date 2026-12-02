@@ -1,0 +1,386 @@
+# Spanish (Colombia) translation for nowayno-core.
+# Source of truth for the generated .mo, .l10n.php and .json files.
+msgid ""
+msgstr ""
+"Project-Id-Version: nowayno-core\n"
+"Language: es_CO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: nowayno-core\n"
+
+msgid "\"Listen now\" link"
+msgstr "Enlace de «Escuchar ahora»"
+
+msgid "(no title)"
+msgstr "(sin título)"
+
+msgid "(opens in a new tab)"
+msgstr "(se abre en una pestaña nueva)"
+
+msgid "A smart link (e.g. a link-in-bio page). If empty, the first platform below is used."
+msgstr "Un enlace inteligente (p. ej., una página de link-in-bio). Si está vacío, se usa la primera plataforma de abajo."
+
+msgid "A specific release"
+msgstr "Un lanzamiento específico"
+
+msgid "Add band member"
+msgstr "Añadir integrante"
+
+msgid "Add concert"
+msgstr "Añadir concierto"
+
+msgid "Add release"
+msgstr "Añadir lanzamiento"
+
+msgid "Add video"
+msgstr "Añadir video"
+
+msgid "Album"
+msgstr "Álbum"
+
+msgid "All concerts"
+msgstr "Todos los conciertos"
+
+msgid "All members"
+msgstr "Todos los integrantes"
+
+msgid "All releases"
+msgstr "Todos los lanzamientos"
+
+msgid "All videos"
+msgstr "Todos los videos"
+
+msgid "Audio preview (optional)"
+msgstr "Adelanto de audio (opcional)"
+
+msgid "Background photo"
+msgstr "Foto de fondo"
+
+msgid "Band"
+msgstr "Banda"
+
+msgid "Band member"
+msgstr "Integrante"
+
+msgid "Band members"
+msgstr "Integrantes"
+
+msgctxt "block title"
+msgid "Brand logo"
+msgstr "Logo de la marca"
+
+msgid "Cancelled"
+msgstr "Cancelado"
+
+msgid "Choose audio"
+msgstr "Elegir audio"
+
+msgid "Choose photo"
+msgstr "Elegir foto"
+
+msgid "Circular symbol"
+msgstr "Símbolo circular"
+
+msgid "City"
+msgstr "Ciudad"
+
+msgid "Concert"
+msgstr "Concierto"
+
+msgid "Concert date"
+msgstr "Fecha del concierto"
+
+msgid "Concerts"
+msgstr "Conciertos"
+
+msgctxt "block title"
+msgid "Concerts"
+msgstr "Conciertos"
+
+msgid "Cover art"
+msgstr "Portada"
+
+msgid "Cover art of %s"
+msgstr "Portada de %s"
+
+msgid "Current release (single release template)"
+msgstr "Lanzamiento actual (plantilla de lanzamiento)"
+
+msgid "Date and time"
+msgstr "Fecha y hora"
+
+msgid "Details"
+msgstr "Detalles"
+
+msgid "EP"
+msgstr "EP"
+
+msgid "Edit band member"
+msgstr "Editar integrante"
+
+msgid "Edit concert"
+msgstr "Editar concierto"
+
+msgid "Edit release"
+msgstr "Editar lanzamiento"
+
+msgid "Edit video"
+msgstr "Editar video"
+
+msgid "Featured"
+msgstr "Destacado"
+
+msgid "Featured on the homepage"
+msgstr "Destacado en la página de inicio"
+
+msgid "Featured release"
+msgstr "Lanzamiento destacado"
+
+msgctxt "block title"
+msgid "Featured release"
+msgstr "Lanzamiento destacado"
+
+msgid "Featured release (automatic)"
+msgstr "Lanzamiento destacado (automático)"
+
+msgid "Free entry"
+msgstr "Entrada libre"
+
+msgid "Full logo"
+msgstr "Logo completo"
+
+msgid "Full-screen hero"
+msgstr "Portada a pantalla completa"
+
+msgctxt "block description"
+msgid "Hero for a release: cover art, title, Listen now button, streaming links and optional audio preview."
+msgstr "Portada para un lanzamiento: carátula, título, botón Escuchar ahora, enlaces de streaming y adelanto de audio opcional."
+
+msgctxt "block description"
+msgid "Latest music videos. The YouTube player loads only when a visitor presses play."
+msgstr "Últimos videoclips. El reproductor de YouTube se carga solo cuando el visitante presiona reproducir."
+
+msgid "Layout"
+msgstr "Diseño"
+
+msgid "Link to homepage"
+msgstr "Enlazar a la página de inicio"
+
+msgctxt "block description"
+msgid "List of upcoming or past concerts with dates, venues and ticket links."
+msgstr "Lista de conciertos próximos o pasados con fechas, lugares y enlaces de boletas."
+
+msgid "Listen now"
+msgstr "Escuchar ahora"
+
+msgid "Local time of the venue (site timezone)."
+msgstr "Hora local del lugar (zona horaria del sitio)."
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Message when there are no concerts"
+msgstr "Mensaje cuando no hay conciertos"
+
+msgid "Music"
+msgstr "Música"
+
+msgctxt "block title"
+msgid "Music videos"
+msgstr "Videoclips"
+
+msgid "New release"
+msgstr "Nuevo lanzamiento"
+
+msgid "No Way No"
+msgstr "No Way No"
+
+msgid "No band members found."
+msgstr "No se encontraron integrantes."
+
+msgid "No concerts found."
+msgstr "No se encontraron conciertos."
+
+msgid "No dates announced yet."
+msgstr "Aún no hay fechas anunciadas."
+
+msgid "No release to show yet. Add one under Music → Add release."
+msgstr "Aún no hay lanzamientos para mostrar. Añade uno en Música → Añadir lanzamiento."
+
+msgid "No releases found."
+msgstr "No se encontraron lanzamientos."
+
+msgid "No videos found."
+msgstr "No se encontraron videos."
+
+msgid "No videos yet. Add one under Videos → Add video."
+msgstr "Aún no hay videos. Añade uno en Videos → Añadir video."
+
+msgid "Number of concerts"
+msgstr "Número de conciertos"
+
+msgid "Number of videos"
+msgstr "Número de videos"
+
+msgid "Official No Way No logo (full)"
+msgstr "Logo oficial de No Way No (completo)"
+
+msgid "Official No Way No symbol (circular)"
+msgstr "Símbolo oficial de No Way No (circular)"
+
+msgid "Optional band or live photo behind the release. It is shown in high-contrast black and white."
+msgstr "Foto opcional de la banda o en vivo detrás del lanzamiento. Se muestra en blanco y negro de alto contraste."
+
+msgid "Out %s"
+msgstr "Sale el %s"
+
+msgid "Past concerts"
+msgstr "Conciertos pasados"
+
+msgid "Play video: %s"
+msgstr "Reproducir video: %s"
+
+msgid "Portrait"
+msgstr "Retrato"
+
+msgid "Preview"
+msgstr "Adelanto"
+
+msgid "Release"
+msgstr "Lanzamiento"
+
+msgid "Release date"
+msgstr "Fecha de lanzamiento"
+
+msgid "Release details"
+msgstr "Datos del lanzamiento"
+
+msgid "Releases"
+msgstr "Lanzamientos"
+
+msgid "Remove"
+msgstr "Quitar"
+
+msgid "Remove photo"
+msgstr "Quitar foto"
+
+msgid "Replace"
+msgstr "Reemplazar"
+
+msgid "Replace audio"
+msgstr "Reemplazar audio"
+
+msgid "Replace photo"
+msgstr "Reemplazar foto"
+
+msgid "Reset"
+msgstr "Restablecer"
+
+msgid "Role"
+msgstr "Rol"
+
+msgid "Role / instrument"
+msgstr "Rol / instrumento"
+
+msgid "Search concerts"
+msgstr "Buscar conciertos"
+
+msgid "Search releases"
+msgstr "Buscar lanzamientos"
+
+msgid "Set cover art"
+msgstr "Establecer portada"
+
+msgid "Set portrait"
+msgstr "Establecer retrato"
+
+msgid "Set thumbnail"
+msgstr "Establecer miniatura"
+
+msgid "Show"
+msgstr "Mostrar"
+
+msgid "Show streaming platforms"
+msgstr "Mostrar plataformas de streaming"
+
+msgid "Shows the release marked \"Featured on the homepage\", or the newest one."
+msgstr "Muestra el lanzamiento marcado como «Destacado en la página de inicio» o, si no hay, el más reciente."
+
+msgid "Single"
+msgstr "Sencillo"
+
+msgid "Sold out"
+msgstr "Agotado"
+
+msgid "Status"
+msgstr "Estado"
+
+msgid "Streaming platforms"
+msgstr "Plataformas de streaming"
+
+msgid "The newest featured release opens the homepage."
+msgstr "El lanzamiento destacado más reciente abre la página de inicio."
+
+msgid "The newest video is shown large."
+msgstr "El video más reciente se muestra en grande."
+
+msgctxt "block description"
+msgid "The official No Way No logo or its circular symbol. Upload it once and it updates everywhere it is used."
+msgstr "El logo oficial de No Way No o su símbolo circular. Súbelo una vez y se actualiza en todos los lugares donde se usa."
+
+msgid "The thumbnail is taken from YouTube unless you set one."
+msgstr "La miniatura se toma de YouTube, a menos que establezcas una."
+
+msgid "Thumbnail"
+msgstr "Miniatura"
+
+msgid "Tickets"
+msgstr "Boletas"
+
+msgid "Tickets link"
+msgstr "Enlace de boletas"
+
+msgid "Title heading level"
+msgstr "Nivel de encabezado del título"
+
+msgid "Type"
+msgstr "Tipo"
+
+msgid "Upcoming concerts"
+msgstr "Próximos conciertos"
+
+msgid "Upload the official No Way No artwork. It is stored once and reused in every place this block appears."
+msgstr "Sube el arte oficial de No Way No. Se guarda una sola vez y se reutiliza en cada lugar donde aparezca este bloque."
+
+msgid "Use the \"Order\" field to sort the line-up."
+msgstr "Usa el campo «Orden» para ordenar la alineación."
+
+msgid "Use the official artwork only (transparent SVG or PNG). The symbol falls back to the full logo until it is uploaded."
+msgstr "Usa solo el arte oficial (SVG o PNG transparente). Mientras no subas el símbolo, se usa el logo completo."
+
+msgid "Venue"
+msgstr "Lugar"
+
+msgid "Version"
+msgstr "Versión"
+
+msgid "Video"
+msgstr "Video"
+
+msgid "Videos"
+msgstr "Videos"
+
+msgid "Width (px)"
+msgstr "Ancho (px)"
+
+msgid "YouTube link"
+msgstr "Enlace de YouTube"
+
+msgid "for %1$s, %2$s (opens in a new tab)"
+msgstr "para %1$s, %2$s (se abre en una pestaña nueva)"
+
+msgctxt "release URL slug"
+msgid "music"
+msgstr "musica"

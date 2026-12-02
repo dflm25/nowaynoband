@@ -1,0 +1,50 @@
+# Only the custom work is versioned: the nowayno theme, the nowayno-core
+# plugin and the project docs. WordPress core, other themes/plugins,
+# uploads and local config are installed or created per environment.
+
+# ---- Ignore everything at the root, then re-include what we own ----
+/*
+!/.gitignore
+!/CLAUDE.md
+!/README.md
+
+# ---- wp-content: only our theme and plugin ----
+!/wp-content/
+/wp-content/*
+# Media library (already covered by the line above; listed explicitly).
+/wp-content/uploads/
+
+!/wp-content/themes/
+/wp-content/themes/*
+!/wp-content/themes/nowayno/
+
+!/wp-content/plugins/
+/wp-content/plugins/*
+!/wp-content/plugins/nowayno-core/
+
+# ---- Inside our packages ----
+# Dependencies (npm install). Per package, plus a catch-all for any other.
+/wp-content/plugins/nowayno-core/node_modules/
+/wp-content/themes/nowayno/node_modules/
+node_modules/
+npm-debug.log*
+.eslintcache
+*.zip
+
+# build/ IS versioned on purpose: the plugin needs it at runtime and there
+# is no CI step that builds it on deploy (see CLAUDE.md).
+
+# ---- Secrets and environment files (anywhere) ----
+wp-config.php
+.env
+.env.*
+*.sql
+*.sql.gz
+*.log
+
+# ---- OS / editor noise ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

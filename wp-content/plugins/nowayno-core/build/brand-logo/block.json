@@ -1,0 +1,50 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "nowayno/brand-logo",
+  "version": "1.0.0",
+  "title": "Brand logo",
+  "category": "nowayno",
+  "icon": "marker",
+  "description": "The official No Way No logo or its circular symbol. Upload it once and it updates everywhere it is used.",
+  "keywords": [
+    "logo",
+    "symbol",
+    "brand",
+    "identity"
+  ],
+  "textdomain": "nowayno-core",
+  "attributes": {
+    "variant": {
+      "type": "string",
+      "enum": [
+        "full",
+        "symbol"
+      ],
+      "default": "full"
+    },
+    "width": {
+      "type": "number",
+      "default": 160
+    },
+    "isLink": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "left",
+      "center",
+      "right",
+      "wide"
+    ],
+    "spacing": {
+      "margin": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php"
+}

@@ -1,0 +1,101 @@
+{
+	"translation-revision-date": "2026-12-02 00:00+0000",
+	"generator": "nowayno-i18n",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "es_CO",
+				"plural-forms": "nplurals=2; plural=n != 1;"
+			},
+			"\"Listen now\" link": [
+				"Enlace de «Escuchar ahora»"
+			],
+			"A smart link (e.g. a link-in-bio page). If empty, the first platform below is used.": [
+				"Un enlace inteligente (p. ej., una página de link-in-bio). Si está vacío, se usa la primera plataforma de abajo."
+			],
+			"Audio preview (optional)": [
+				"Adelanto de audio (opcional)"
+			],
+			"Choose audio": [
+				"Elegir audio"
+			],
+			"City": [
+				"Ciudad"
+			],
+			"Date and time": [
+				"Fecha y hora"
+			],
+			"Details": [
+				"Detalles"
+			],
+			"Featured": [
+				"Destacado"
+			],
+			"Featured on the homepage": [
+				"Destacado en la página de inicio"
+			],
+			"Listen now": [
+				"Escuchar ahora"
+			],
+			"Local time of the venue (site timezone).": [
+				"Hora local del lugar (zona horaria del sitio)."
+			],
+			"Music": [
+				"Música"
+			],
+			"Release": [
+				"Lanzamiento"
+			],
+			"Release date": [
+				"Fecha de lanzamiento"
+			],
+			"Release details": [
+				"Datos del lanzamiento"
+			],
+			"Remove": [
+				"Quitar"
+			],
+			"Replace": [
+				"Reemplazar"
+			],
+			"Replace audio": [
+				"Reemplazar audio"
+			],
+			"Role": [
+				"Rol"
+			],
+			"Role / instrument": [
+				"Rol / instrumento"
+			],
+			"Status": [
+				"Estado"
+			],
+			"The newest featured release opens the homepage.": [
+				"El lanzamiento destacado más reciente abre la página de inicio."
+			],
+			"The thumbnail is taken from YouTube unless you set one.": [
+				"La miniatura se toma de YouTube, a menos que establezcas una."
+			],
+			"Tickets": [
+				"Boletas"
+			],
+			"Tickets link": [
+				"Enlace de boletas"
+			],
+			"Type": [
+				"Tipo"
+			],
+			"Use the \"Order\" field to sort the line-up.": [
+				"Usa el campo «Orden» para ordenar la alineación."
+			],
+			"Venue": [
+				"Lugar"
+			],
+			"YouTube link": [
+				"Enlace de YouTube"
+			]
+		}
+	}
+}

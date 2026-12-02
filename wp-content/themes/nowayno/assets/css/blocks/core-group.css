@@ -1,0 +1,29 @@
+/* Poster frame: hairline box with red registration corners. */
+.wp-block-group.is-style-nwn-poster {
+	position: relative;
+	border: 1px solid var(--wp--preset--color--border);
+}
+
+.wp-block-group.is-style-nwn-poster::before,
+.wp-block-group.is-style-nwn-poster::after {
+	content: "";
+	position: absolute;
+	width: 1.25rem;
+	height: 1.25rem;
+	border: 0 solid var(--wp--preset--color--red);
+	pointer-events: none;
+}
+
+.wp-block-group.is-style-nwn-poster::before {
+	top: -1px;
+	left: -1px;
+	border-top-width: 2px;
+	border-left-width: 2px;
+}
+
+.wp-block-group.is-style-nwn-poster::after {
+	right: -1px;
+	bottom: -1px;
+	border-right-width: 2px;
+	border-bottom-width: 2px;
+}

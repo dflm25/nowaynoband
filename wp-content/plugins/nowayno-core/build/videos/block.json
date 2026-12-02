@@ -1,0 +1,42 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "nowayno/videos",
+  "version": "1.0.0",
+  "title": "Music videos",
+  "category": "nowayno",
+  "icon": "video-alt3",
+  "description": "Latest music videos. The YouTube player loads only when a visitor presses play.",
+  "keywords": [
+    "youtube",
+    "video",
+    "clip",
+    "music video"
+  ],
+  "textdomain": "nowayno-core",
+  "attributes": {
+    "count": {
+      "type": "number",
+      "default": 3
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "anchor": true,
+    "interactivity": true,
+    "spacing": {
+      "margin": [
+        "top",
+        "bottom"
+      ]
+    }
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css",
+  "viewScriptModule": "file:./view.js",
+  "render": "file:./render.php"
+}

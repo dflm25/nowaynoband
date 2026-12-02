@@ -1,0 +1,13 @@
+/* Monochrome: high-contrast black & white that warms to colour on hover. */
+.wp-block-image.is-style-nwn-mono {
+	overflow: hidden;
+}
+
+.wp-block-image.is-style-nwn-mono img {
+	filter: grayscale(1) contrast(1.25);
+	transition: filter var(--wp--custom--motion--duration-slow) var(--wp--custom--motion--ease-out);
+}
+
+.wp-block-image.is-style-nwn-mono:hover img {
+	filter: grayscale(0.2) contrast(1.1);
+}

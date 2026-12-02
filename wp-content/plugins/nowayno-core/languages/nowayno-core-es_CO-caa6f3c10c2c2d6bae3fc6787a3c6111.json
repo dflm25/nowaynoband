@@ -1,0 +1,50 @@
+{
+	"translation-revision-date": "2026-12-02 00:00+0000",
+	"generator": "nowayno-i18n",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "es_CO",
+				"plural-forms": "nplurals=2; plural=n != 1;"
+			},
+			"Circular symbol": [
+				"Símbolo circular"
+			],
+			"Full logo": [
+				"Logo completo"
+			],
+			"Link to homepage": [
+				"Enlazar a la página de inicio"
+			],
+			"Logo": [
+				"Logo"
+			],
+			"No Way No": [
+				"No Way No"
+			],
+			"Replace": [
+				"Reemplazar"
+			],
+			"Reset": [
+				"Restablecer"
+			],
+			"Type": [
+				"Tipo"
+			],
+			"Upload the official No Way No artwork. It is stored once and reused in every place this block appears.": [
+				"Sube el arte oficial de No Way No. Se guarda una sola vez y se reutiliza en cada lugar donde aparezca este bloque."
+			],
+			"Use the official artwork only (transparent SVG or PNG). The symbol falls back to the full logo until it is uploaded.": [
+				"Usa solo el arte oficial (SVG o PNG transparente). Mientras no subas el símbolo, se usa el logo completo."
+			],
+			"Version": [
+				"Versión"
+			],
+			"Width (px)": [
+				"Ancho (px)"
+			]
+		}
+	}
+}

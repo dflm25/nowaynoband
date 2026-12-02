@@ -1,0 +1,193 @@
+/* ---------- Discography: one dominant cover, then a tight grid ---------- */
+
+.wp-block-post-template.is-style-nwn-discography {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: var(--wp--preset--spacing--50) var(--wp--preset--spacing--40);
+}
+
+.wp-block-post-template.is-style-nwn-discography > li {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+	margin: 0;
+}
+
+.wp-block-post-template.is-style-nwn-discography > li:first-child {
+	grid-column: 1 / -1;
+}
+
+.wp-block-post-template.is-style-nwn-discography .wp-block-post-featured-image {
+	position: relative;
+	margin: 0 0 0.5rem;
+	overflow: hidden;
+	background: var(--wp--preset--color--surface);
+}
+
+.wp-block-post-template.is-style-nwn-discography .wp-block-post-featured-image img {
+	transition: transform 1s var(--wp--custom--motion--ease-out);
+}
+
+.wp-block-post-template.is-style-nwn-discography .wp-block-post-featured-image::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	border: 2px solid var(--wp--preset--color--red);
+	opacity: 0;
+	transition: opacity var(--wp--custom--motion--duration-base) linear;
+	pointer-events: none;
+}
+
+.wp-block-post-template.is-style-nwn-discography > li:hover .wp-block-post-featured-image::after,
+.wp-block-post-template.is-style-nwn-discography > li:focus-within .wp-block-post-featured-image::after {
+	opacity: 1;
+}
+
+.wp-block-post-template.is-style-nwn-discography .wp-block-post-title {
+	margin: 0;
+	font-size: var(--wp--preset--font-size--large);
+	line-height: 1;
+}
+
+.wp-block-post-template.is-style-nwn-discography > li:first-child .wp-block-post-title {
+	font-size: var(--wp--preset--font-size--xx-large);
+}
+
+.wp-block-post-template.is-style-nwn-discography .wp-block-post-title a:hover {
+	color: var(--wp--preset--color--white);
+	text-decoration: underline;
+	text-decoration-color: var(--wp--preset--color--red);
+	text-underline-offset: 0.1em;
+}
+
+@media (min-width: 782px) {
+	.wp-block-post-template.is-style-nwn-discography {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+		align-items: end;
+	}
+
+	.wp-block-post-template.is-style-nwn-discography > li:first-child {
+		grid-column: span 2;
+		grid-row: span 2;
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.wp-block-post-template.is-style-nwn-discography > li:hover .wp-block-post-featured-image img {
+		transform: scale(1.04);
+	}
+}
+
+/* ---------- Line-up: staggered portraits with names cut across them ---------- */
+
+/*
+ * Columns adapt to the number of members so nobody is left alone on a row:
+ * 3 → 3, 4 → 4, 5 → 5, 6 → 3 × 2, 7+ → 4 per row. Flex + centring keeps
+ * any remainder (odd count on mobile, 7 members) centred under the row.
+ */
+.wp-block-post-template.is-style-nwn-lineup {
+	--nwn-cols: 2;
+	--nwn-gap-x: var(--wp--preset--spacing--40);
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: var(--wp--preset--spacing--60) var(--nwn-gap-x);
+	counter-reset: nwn-member;
+}
+
+.wp-block-post-template.is-style-nwn-lineup > li {
+	position: relative;
+	flex: 0 0 calc((100% - (var(--nwn-cols) - 1) * var(--nwn-gap-x)) / var(--nwn-cols));
+	min-width: 0;
+	margin: 0;
+	container-type: inline-size;
+	counter-increment: nwn-member;
+}
+
+.wp-block-post-template.is-style-nwn-lineup > li::before {
+	content: counter(nwn-member, decimal-leading-zero);
+	position: absolute;
+	top: 0.75rem;
+	left: 0.75rem;
+	z-index: 2;
+	padding: 0.2rem 0.4rem;
+	background: var(--wp--preset--color--black);
+	color: var(--wp--preset--color--red);
+	font-family: var(--wp--preset--font-family--mono);
+	font-size: var(--wp--preset--font-size--x-small);
+	font-weight: 500;
+	letter-spacing: 0.14em;
+}
+
+.wp-block-post-template.is-style-nwn-lineup .wp-block-post-featured-image {
+	margin: 0;
+	overflow: hidden;
+	background: var(--wp--preset--color--surface);
+}
+
+.wp-block-post-template.is-style-nwn-lineup .wp-block-post-featured-image img {
+	filter: grayscale(1) contrast(1.3) brightness(0.9);
+	transition:
+		filter var(--wp--custom--motion--duration-slow) var(--wp--custom--motion--ease-out),
+		transform 1.2s var(--wp--custom--motion--ease-out);
+}
+
+.wp-block-post-template.is-style-nwn-lineup > li:hover .wp-block-post-featured-image img {
+	filter: grayscale(1) contrast(1.4) brightness(1);
+}
+
+.wp-block-post-template.is-style-nwn-lineup .wp-block-post-title {
+	position: relative;
+	z-index: 1;
+	margin: -0.5em 0 0;
+	/* Sized by the portrait's width, so 3 or 5 columns both fit. */
+	font-size: clamp(1.5rem, 17cqi, 4.5rem);
+	line-height: 0.85;
+	overflow-wrap: anywhere;
+}
+
+.wp-block-post-template.is-style-nwn-lineup .wp-block-post-excerpt {
+	margin-top: 0.5rem;
+	font-size: var(--wp--preset--font-size--small);
+}
+
+.wp-block-post-template.is-style-nwn-lineup .wp-block-post-excerpt__more-text {
+	display: none;
+}
+
+@media (min-width: 782px) {
+	.wp-block-post-template.is-style-nwn-lineup {
+		--nwn-cols: 4;
+	}
+
+	.wp-block-post-template.is-style-nwn-lineup:has(> li:nth-child(3):last-child),
+	.wp-block-post-template.is-style-nwn-lineup:has(> li:nth-child(6):last-child) {
+		--nwn-cols: 3;
+	}
+
+	.wp-block-post-template.is-style-nwn-lineup:has(> li:nth-child(5):last-child) {
+		--nwn-cols: 5;
+	}
+
+	/* Staggered rhythm: drop every other portrait (the middle one with 3 columns). */
+	.wp-block-post-template.is-style-nwn-lineup > li:nth-child(even) {
+		margin-top: var(--wp--preset--spacing--70);
+	}
+
+	.wp-block-post-template.is-style-nwn-lineup:has(> li:nth-child(3):last-child) > li,
+	.wp-block-post-template.is-style-nwn-lineup:has(> li:nth-child(6):last-child) > li {
+		margin-top: 0;
+	}
+
+	.wp-block-post-template.is-style-nwn-lineup:has(> li:nth-child(3):last-child) > li:nth-child(3n + 2),
+	.wp-block-post-template.is-style-nwn-lineup:has(> li:nth-child(6):last-child) > li:nth-child(3n + 2) {
+		margin-top: var(--wp--preset--spacing--70);
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.wp-block-post-template.is-style-nwn-lineup > li:hover .wp-block-post-featured-image img {
+		transform: scale(1.05);
+	}
+}

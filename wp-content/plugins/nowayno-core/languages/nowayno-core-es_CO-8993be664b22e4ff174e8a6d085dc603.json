@@ -1,0 +1,29 @@
+{
+	"translation-revision-date": "2026-12-02 00:00+0000",
+	"generator": "nowayno-i18n",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "es_CO",
+				"plural-forms": "nplurals=2; plural=n != 1;"
+			},
+			"Number of videos": [
+				"Número de videos"
+			],
+			"The newest video is shown large.": [
+				"El video más reciente se muestra en grande."
+			],
+			"Type": [
+				"Tipo"
+			],
+			"Video": [
+				"Video"
+			],
+			"Videos": [
+				"Videos"
+			]
+		}
+	}
+}

@@ -1,0 +1,21 @@
+{
+	"name": "nowayno-core",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Content model and blocks for the No Way No website.",
+	"license": "GPL-2.0-or-later",
+	"engines": {
+		"node": ">=20.10.0"
+	},
+	"scripts": {
+		"build": "wp-scripts build --blocks-manifest --experimental-modules",
+		"start": "wp-scripts start --blocks-manifest --experimental-modules",
+		"lint:js": "wp-scripts lint-js src",
+		"lint:css": "wp-scripts lint-style \"src/**/*.scss\"",
+		"format": "wp-scripts format src",
+		"plugin-zip": "wp-scripts plugin-zip"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^37.2.0"
+	}
+}

@@ -1,0 +1,162 @@
+/**
+ * Music videos: one large screening frame plus a numbered side reel.
+ */
+.nwn-videos {
+	--nwn-red: var(--wp--preset--color--red, #ea2423);
+}
+
+.nwn-videos__list {
+	display: grid;
+	gap: var(--wp--preset--spacing--50, 2rem);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.nwn-video {
+	min-width: 0;
+}
+
+.nwn-video__frame {
+	position: relative;
+	overflow: hidden;
+	aspect-ratio: 16 / 9;
+	background: var(--wp--preset--color--surface, #171717);
+}
+
+.nwn-video__play {
+	position: absolute;
+	inset: 0;
+	display: block;
+	width: 100%;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: inherit;
+	cursor: pointer;
+
+	img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		filter: grayscale(1) contrast(1.15) brightness(0.8);
+		transition:
+			filter var(--wp--custom--motion--duration-slow, 720ms) var(--wp--custom--motion--ease-out, ease-out),
+			transform var(--wp--custom--motion--duration-slow, 720ms) var(--wp--custom--motion--ease-out, ease-out);
+	}
+
+	&:hover img,
+	&:focus-visible img {
+		filter: none;
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wp--preset--color--white, #fff);
+		outline-offset: -6px;
+	}
+}
+
+/* Red disc with a play triangle; the disc borrows the logo's circle. */
+.nwn-video__icon {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: clamp(3.5rem, 2.5rem + 3vw, 6rem);
+	aspect-ratio: 1;
+	border-radius: 50%;
+	background: var(--nwn-red);
+	transform: translate(-50%, -50%);
+	transition: transform var(--wp--custom--motion--duration-base, 320ms) var(--wp--custom--motion--ease-out, ease-out);
+
+	&::after {
+		content: "";
+		position: absolute;
+		top: 50%;
+		left: 54%;
+		width: 32%;
+		height: 36%;
+		background: var(--wp--preset--color--black, #000);
+		clip-path: polygon(0 0, 100% 50%, 0 100%);
+		transform: translate(-50%, -50%);
+	}
+}
+
+.nwn-video:not(.is-featured) .nwn-video__icon {
+	width: 3rem;
+}
+
+.nwn-video__player {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	border: 0;
+}
+
+.nwn-video__caption {
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr);
+	column-gap: 1rem;
+	align-items: baseline;
+	padding-top: var(--wp--preset--spacing--30, 1rem);
+}
+
+.nwn-video__index {
+	color: var(--nwn-red);
+	font-family: var(--wp--preset--font-family--mono);
+	font-size: var(--wp--preset--font-size--x-small, 0.75rem);
+	font-weight: 500;
+	letter-spacing: 0.14em;
+}
+
+.nwn-video__title {
+	margin: 0;
+	font-family: var(--wp--preset--font-family--display);
+	font-size: var(--wp--preset--font-size--large, 1.5rem);
+	font-weight: 700;
+	line-height: 1.05;
+	text-transform: uppercase;
+}
+
+.nwn-video.is-featured .nwn-video__title {
+	font-size: var(--wp--preset--font-size--x-large, 2.5rem);
+	font-weight: 800;
+}
+
+.nwn-video__excerpt {
+	grid-column: 2;
+	max-width: 60ch;
+	margin: 0.5rem 0 0;
+	color: var(--wp--preset--color--text-secondary, #ccc);
+	font-size: var(--wp--preset--font-size--small, 0.875rem);
+}
+
+@media (min-width: 782px) {
+
+	.nwn-videos.has-list .nwn-videos__list {
+		grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+		align-items: start;
+	}
+
+	.nwn-videos.has-list .nwn-video.is-featured {
+		grid-row: span 3;
+	}
+
+	.nwn-videos.has-list .nwn-video:not(.is-featured) {
+		padding-bottom: var(--wp--preset--spacing--30, 1rem);
+		border-bottom: 1px solid var(--wp--preset--color--border, #303030);
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+	.nwn-video__play:hover img,
+	.nwn-video__play:focus-visible img {
+		transform: scale(1.03);
+	}
+
+	.nwn-video__play:hover .nwn-video__icon,
+	.nwn-video__play:focus-visible .nwn-video__icon {
+		transform: translate(-50%, -50%) scale(1.12);
+	}
+}

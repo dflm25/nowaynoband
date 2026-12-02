@@ -1,0 +1,34 @@
+.wp-block-separator.is-style-nwn-red-line {
+	width: 100%;
+	max-width: none;
+	height: 0;
+	border: 0 !important;
+	border-top: 2px solid var(--wp--preset--color--red) !important;
+	opacity: 1;
+}
+
+/* Sound wave: bars from an SVG mask; the "played" part is red. */
+.wp-block-separator.is-style-nwn-wave {
+	width: 100%;
+	max-width: none;
+	height: clamp(28px, 3vw, 44px);
+	border: 0 !important;
+	opacity: 1;
+	background:
+		linear-gradient(var(--wp--preset--color--red), var(--wp--preset--color--red)) 0 0 / var(--nwn-played, 34%) 100% no-repeat,
+		var(--wp--preset--color--border);
+	-webkit-mask: url("../../images/wave.svg") 0 50% / auto 100% repeat-x;
+	mask: url("../../images/wave.svg") 0 50% / auto 100% repeat-x;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.nwn-ready .wp-block-separator.is-style-nwn-wave.nwn-reveal {
+		opacity: 1;
+		transform: none;
+		transition: background-size 2.4s var(--wp--custom--motion--ease-out);
+	}
+
+	.nwn-ready .wp-block-separator.is-style-nwn-wave.nwn-reveal:not(.is-revealed) {
+		background-size: 0 100%, auto;
+	}
+}
