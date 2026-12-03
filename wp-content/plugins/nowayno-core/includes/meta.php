@@ -110,6 +110,23 @@ function register_meta_fields() {
 add_action( 'init', __NAMESPACE__ . '\\register_meta_fields' );
 
 /**
+ * Keeps the plugin's fields out of the generic "Custom fields" box.
+ *
+ * They are edited in the "Details" panel, which knows each field's type and
+ * format. Typing them by hand there saved wrong keys and free-text dates that
+ * the site can't read. Saving through REST is unaffected: every field has its
+ * own auth_callback.
+ *
+ * @param bool   $protected Whether the key is protected.
+ * @param string $meta_key  Meta key.
+ * @return bool
+ */
+function protect_meta_keys( $protected, $meta_key ) {
+	return 0 === strpos( $meta_key, 'nwn_' ) ? true : $protected;
+}
+add_filter( 'is_protected_meta', __NAMESPACE__ . '\\protect_meta_keys', 10, 2 );
+
+/**
  * Release types and their display labels.
  *
  * @return array<string, string>

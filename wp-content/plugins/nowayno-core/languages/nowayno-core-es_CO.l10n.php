@@ -67,6 +67,7 @@ return array(
 		'No Way No' => 'No Way No',
 		'No band members found.' => 'No se encontraron integrantes.',
 		'No concerts found.' => 'No se encontraron conciertos.',
+		'No date: not shown on the site' => 'Sin fecha: no aparece en el sitio',
 		'No dates announced yet.' => 'Aún no hay fechas anunciadas.',
 		'No release to show yet. Add one under Music → Add release.' => 'Aún no hay lanzamientos para mostrar. Añade uno en Música → Añadir lanzamiento.',
 		'No releases found.' => 'No se encontraron lanzamientos.',

@@ -61,7 +61,12 @@ function render_column( $column, $post_id ) {
 	switch ( $column ) {
 		case 'nwn_event_date':
 			$event = get_event_data( $post_id );
-			echo esc_html( $event && $event['datetime'] ? wp_date( get_option( 'date_format' ) . ' H:i', strtotime( $event['datetime'] ) ) : '—' );
+			if ( $event && $event['datetime'] ) {
+				echo esc_html( wp_date( get_option( 'date_format' ) . ' H:i', strtotime( $event['datetime'] ) ) );
+			} else {
+				// Without a date the concert can't be placed as upcoming or past.
+				echo '<strong>' . esc_html__( 'No date: not shown on the site', 'nowayno-core' ) . '</strong>';
+			}
 			break;
 		case 'nwn_event_city':
 		case 'nwn_member_role':
@@ -108,12 +113,31 @@ function admin_event_order( $query ) {
 		return;
 	}
 	$orderby = $query->get( 'orderby' );
-	if ( ! $orderby || 'nwn_event_date' === $orderby ) {
-		$query->set( 'meta_key', 'nwn_event_date' );
-		$query->set( 'orderby', 'meta_value' );
-		if ( ! $query->get( 'order' ) ) {
-			$query->set( 'order', 'DESC' );
-		}
+	if ( $orderby && 'nwn_event_date' !== $orderby ) {
+		return;
 	}
+	// EXISTS OR NOT EXISTS: a plain meta_key would hide concerts without a date,
+	// and those are exactly the ones the editor needs to find and fix.
+	$query->set(
+		'meta_query', // phpcs:ignore WordPress.DB.SlowDBQuery
+		array(
+			'relation'   => 'OR',
+			'event_date' => array(
+				'key'     => 'nwn_event_date',
+				'compare' => 'EXISTS',
+			),
+			array(
+				'key'     => 'nwn_event_date',
+				'compare' => 'NOT EXISTS',
+			),
+		)
+	);
+	$query->set(
+		'orderby',
+		array(
+			'event_date' => $query->get( 'order' ) ? $query->get( 'order' ) : 'DESC',
+			'date'       => 'DESC',
+		)
+	);
 }
 add_action( 'pre_get_posts', __NAMESPACE__ . '\\admin_event_order' );

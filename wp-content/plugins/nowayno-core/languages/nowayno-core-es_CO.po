@@ -203,6 +203,9 @@ msgstr "No se encontraron integrantes."
 msgid "No concerts found."
 msgstr "No se encontraron conciertos."
 
+msgid "No date: not shown on the site"
+msgstr "Sin fecha: no aparece en el sitio"
+
 msgid "No dates announced yet."
 msgstr "Aún no hay fechas anunciadas."
 
