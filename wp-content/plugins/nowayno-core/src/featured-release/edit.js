@@ -67,14 +67,29 @@ export default function Edit( { attributes, setAttributes, context } ) {
 									'nowayno-core'
 								),
 							},
+							{
+								value: 'none',
+								label: __(
+									'None (leave blank)',
+									'nowayno-core'
+								),
+							},
 						] }
 						help={
-							source === 'featured'
-								? __(
-										'Shows the release marked "Featured on the homepage", or the newest one.',
-										'nowayno-core'
-									)
-								: undefined
+							{
+								featured: __(
+									'Shows the release marked "Featured on the homepage", or the newest one.',
+									'nowayno-core'
+								),
+								selected: __(
+									'Clear the field to leave the block blank.',
+									'nowayno-core'
+								),
+								none: __(
+									'No release is shown. As a full-screen hero it keeps only its background image.',
+									'nowayno-core'
+								),
+							}[ source ]
 						}
 						onChange={ ( value ) =>
 							setAttributes( { source: value } )

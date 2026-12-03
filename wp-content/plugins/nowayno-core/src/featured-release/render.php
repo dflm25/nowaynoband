@@ -14,9 +14,15 @@ use function NoWayNo\Core\get_release_data;
 
 defined( 'ABSPATH' ) || exit;
 
+$nwn_is_hero = ! empty( $attributes['isHero'] );
+
 switch ( $attributes['source'] ) {
+	case 'none':
+		$nwn_post = null;
+		break;
 	case 'selected':
-		$nwn_post = get_post( (int) $attributes['releaseId'] );
+		// get_post( 0 ) would return the current page: an empty choice means "none".
+		$nwn_post = $attributes['releaseId'] ? get_post( (int) $attributes['releaseId'] ) : null;
 		break;
 	case 'current':
 		$nwn_post = get_post( isset( $block->context['postId'] ) ? $block->context['postId'] : get_the_ID() );
@@ -27,13 +33,28 @@ switch ( $attributes['source'] ) {
 
 $nwn_release = $nwn_post ? get_release_data( $nwn_post ) : null;
 
+// Left blank on purpose: the hero keeps its background so the page layout
+// (and the header overlaid on it) stays intact; elsewhere nothing is printed.
+$nwn_is_blank = 'none' === $attributes['source'] || ( 'selected' === $attributes['source'] && ! $attributes['releaseId'] );
+
+if ( ! $nwn_release && $nwn_is_blank ) {
+	if ( $nwn_is_hero ) {
+		printf(
+			'<div %s aria-hidden="true">%s<span class="nwn-release__ring"></span></div>',
+			get_block_wrapper_attributes( array( 'class' => 'nwn-release is-hero is-blank' . ( $attributes['backgroundId'] ? ' has-backdrop' : '' ) ) ), // phpcs:ignore WordPress.Security.EscapeOutput
+			$attributes['backgroundId'] ? '<div class="nwn-release__backdrop">' . wp_get_attachment_image( (int) $attributes['backgroundId'], 'full', false, array( 'alt' => '', 'sizes' => '100vw', 'loading' => 'eager', 'fetchpriority' => 'high' ) ) . '</div>' : '' // phpcs:ignore WordPress.Security.EscapeOutput
+		);
+	}
+	echo editor_notice( __( 'No release selected: this block is left blank on the site.', 'nowayno-core' ) ); // phpcs:ignore WordPress.Security.EscapeOutput
+	return;
+}
+
 if ( ! $nwn_release ) {
 	echo editor_notice( __( 'No release to show yet. Add one under Music → Add release.', 'nowayno-core' ) ); // phpcs:ignore WordPress.Security.EscapeOutput
 	return;
 }
 
-$nwn_level   = min( 6, max( 1, (int) $attributes['headingLevel'] ) );
-$nwn_is_hero = ! empty( $attributes['isHero'] );
+$nwn_level = min( 6, max( 1, (int) $attributes['headingLevel'] ) );
 
 if ( $nwn_release['is_future'] ) {
 	$nwn_eyebrow = sprintf(

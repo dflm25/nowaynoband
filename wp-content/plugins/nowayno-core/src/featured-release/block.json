@@ -12,7 +12,7 @@
 	"attributes": {
 		"source": {
 			"type": "string",
-			"enum": [ "featured", "selected", "current" ],
+			"enum": [ "featured", "selected", "current", "none" ],
 			"default": "featured"
 		},
 		"releaseId": {
