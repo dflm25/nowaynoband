@@ -223,8 +223,8 @@ body:not(.editor-styles-wrapper)::after {
 	.nwn-ready .nwn-reveal-text {
 		clip-path: inset(-0.2em -0.2em -0.2em -0.2em);
 		transition:
-			clip-path 1s var(--wp--custom--motion--ease-out),
-			transform 1s var(--wp--custom--motion--ease-out);
+			clip-path 0.6s var(--wp--custom--motion--ease-out),
+			transform 0.6s var(--wp--custom--motion--ease-out);
 	}
 
 	.nwn-ready .nwn-reveal-text:not(.is-revealed) {

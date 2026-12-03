@@ -21,6 +21,15 @@
 			"Choose photo": [
 				"Elegir foto"
 			],
+			"None (leave blank)": [
+				"Ninguno (dejar en blanco)"
+			],
+			"Clear the field to leave the block blank.": [
+				"Borra el campo para dejar el bloque en blanco."
+			],
+			"No release is shown. As a full-screen hero it keeps only its background image.": [
+				"No se muestra ningún lanzamiento. Como portada a pantalla completa solo conserva su imagen de fondo."
+			],
 			"Current release (single release template)": [
 				"Lanzamiento actual (plantilla de lanzamiento)"
 			],

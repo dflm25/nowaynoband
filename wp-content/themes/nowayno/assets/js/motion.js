@@ -36,7 +36,10 @@ function initReveals() {
 				}
 			} );
 		},
-		{ rootMargin: '0px 0px -12% 0px', threshold: 0.05 }
+		// Start slightly BEFORE the element enters (positive bottom margin) so a
+		// title is never seen as an empty gap, even if scrolling stops with it
+		// at the very bottom of the screen.
+		{ rootMargin: '0px 0px 10% 0px', threshold: 0 }
 	);
 
 	targets.forEach( ( el ) => {

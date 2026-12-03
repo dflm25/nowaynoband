@@ -86,6 +86,9 @@ msgstr "Símbolo circular"
 msgid "City"
 msgstr "Ciudad"
 
+msgid "Clear the field to leave the block blank."
+msgstr "Borra el campo para dejar el bloque en blanco."
+
 msgid "Concert"
 msgstr "Concierto"
 
@@ -209,6 +212,12 @@ msgstr "Sin fecha: no aparece en el sitio"
 msgid "No dates announced yet."
 msgstr "Aún no hay fechas anunciadas."
 
+msgid "No release is shown. As a full-screen hero it keeps only its background image."
+msgstr "No se muestra ningún lanzamiento. Como portada a pantalla completa solo conserva su imagen de fondo."
+
+msgid "No release selected: this block is left blank on the site."
+msgstr "Sin lanzamiento seleccionado: este bloque queda en blanco en el sitio."
+
 msgid "No release to show yet. Add one under Music → Add release."
 msgstr "Aún no hay lanzamientos para mostrar. Añade uno en Música → Añadir lanzamiento."
 
@@ -220,6 +229,9 @@ msgstr "No se encontraron videos."
 
 msgid "No videos yet. Add one under Videos → Add video."
 msgstr "Aún no hay videos. Añade uno en Videos → Añadir video."
+
+msgid "None (leave blank)"
+msgstr "Ninguno (dejar en blanco)"
 
 msgid "Number of concerts"
 msgstr "Número de conciertos"

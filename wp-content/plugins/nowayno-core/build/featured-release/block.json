@@ -22,7 +22,8 @@
       "enum": [
         "featured",
         "selected",
-        "current"
+        "current",
+        "none"
       ],
       "default": "featured"
     },

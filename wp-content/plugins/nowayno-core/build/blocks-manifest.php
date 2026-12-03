@@ -130,7 +130,8 @@ return array(
 				'enum' => array(
 					'featured',
 					'selected',
-					'current'
+					'current',
+					'none'
 				),
 				'default' => 'featured'
 			),
