@@ -19,6 +19,7 @@ Never edit WordPress core (`wp-admin/`, `wp-includes/`, root `wp-*.php`) or the 
   - View models in `includes/data.php` (`get_release_data()` etc.). Templates render these arrays, not raw meta.
   - The block bindings source `nowayno/release` (PHP in `includes/blocks.php`, JS mirror in `src/editor/index.js`) shows formatted release data (`meta-line` → "EP · 2026") in core blocks inside Query Loops. Members use `core/post-meta` bindings directly.
   - Query Loop ordering is forced in `includes/queries.php`: releases by `nwn_release_date` (undated ones kept, sorted last), members by `menu_order`, plus the release archive's main query.
+- Link previews (Open Graph + Twitter Card) are printed by the plugin in `includes/social.php`. Image order: the shared page's featured image (for the homepage, the "Inicio" page's) → full brand logo → core site logo → featured release cover (homepage) → site icon. It steps aside when Yoast, Rank Math, AIOSEO or SEOPress is active.
 - The theme degrades without the plugin: `inc/compat.php` shows an admin notice.
 
 Non-obvious constraints:
