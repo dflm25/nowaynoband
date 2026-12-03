@@ -32,6 +32,7 @@ require_once NOWAYNO_CORE_DIR . 'includes/blocks.php';
 require_once NOWAYNO_CORE_DIR . 'includes/editor.php';
 require_once NOWAYNO_CORE_DIR . 'includes/admin.php';
 require_once NOWAYNO_CORE_DIR . 'includes/social.php';
+require_once NOWAYNO_CORE_DIR . 'includes/sections.php';
 
 /**
  * Loads PHP translations bundled with the plugin.

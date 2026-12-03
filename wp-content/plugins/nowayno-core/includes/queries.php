@@ -161,3 +161,43 @@ function release_archive_order( $query ) {
 	$query->set( 'order', '' );
 }
 add_action( 'pre_get_posts', __NAMESPACE__ . '\\release_archive_order' );
+
+/**
+ * Published music videos with a valid YouTube link, newest first.
+ *
+ * Videos are never hosted on this server: only the YouTube URL is stored.
+ * Entries without a recognisable YouTube link are skipped so a typo never
+ * shows a broken player.
+ *
+ * @param int $count Maximum number of videos.
+ * @return array[] View models from get_video_data().
+ */
+function get_videos( $count = 3 ) {
+	$posts = get_posts(
+		array(
+			'post_type'      => VIDEO,
+			'posts_per_page' => 50,
+			'no_found_rows'  => true,
+		)
+	);
+
+	$videos = array_filter(
+		array_map( __NAMESPACE__ . '\\get_video_data', $posts ),
+		static fn( $video ) => $video && $video['youtube_id']
+	);
+
+	return array_slice( array_values( $videos ), 0, max( 1, (int) $count ) );
+}
+
+/**
+ * Whether there is at least one video to show.
+ *
+ * @return bool
+ */
+function has_videos() {
+	static $has = null;
+	if ( null === $has ) {
+		$has = (bool) get_videos( 1 );
+	}
+	return $has;
+}

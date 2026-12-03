@@ -9,20 +9,11 @@
  */
 
 use function NoWayNo\Core\editor_notice;
-use function NoWayNo\Core\get_video_data;
-
-use const NoWayNo\Core\VIDEO;
+use function NoWayNo\Core\get_videos;
 
 defined( 'ABSPATH' ) || exit;
 
-$nwn_posts  = get_posts(
-	array(
-		'post_type'      => VIDEO,
-		'posts_per_page' => max( 1, min( 12, (int) $attributes['count'] ) ),
-		'no_found_rows'  => true,
-	)
-);
-$nwn_videos = array_values( array_filter( array_map( static fn( $post ) => get_video_data( $post ), $nwn_posts ) ) );
+$nwn_videos = get_videos( min( 12, (int) $attributes['count'] ) );
 
 if ( ! $nwn_videos ) {
 	echo editor_notice( __( 'No videos yet. Add one under Videos → Add video.', 'nowayno-core' ) ); // phpcs:ignore WordPress.Security.EscapeOutput
